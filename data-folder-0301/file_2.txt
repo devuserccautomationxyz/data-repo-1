@@ -1,0 +1,16 @@
+=== Data File ===
+Folder: data-folder-0301
+File: file_2.txt
+ID: file-603
+
+User Information:
+Email: user603@example.com
+Phone: +1-555-0603
+Pincode: 000603
+
+Configuration:
+API_KEY: api_key_00603
+DATABASE: db_301.example.com:5432
+REGION: us-east-1
+ENVIRONMENT: test
+TIMESTAMP: 2026-05-24T03:03:00Z
