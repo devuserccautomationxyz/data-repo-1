@@ -1,0 +1,13 @@
+=== Test Data File 9462 ===
+ID: file-9462
+
+User Information:
+Email: user9462@example.com
+Phone: +1-555-9462
+Pincode: 009462
+
+Configuration:
+API_KEY: api_key_09462
+SERVER: server-18.example.com
+TIMESTAMP: 2026-05-24T06:42:00Z
+ENV: test_2
